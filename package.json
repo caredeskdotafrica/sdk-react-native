@@ -1,0 +1,57 @@
+{
+  "name": "@caredesk/react-native",
+  "version": "0.0.0",
+  "description": "React Native in-app help for Caredesk.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/caredeskdotafrica/sdk-react-native.git"
+  },
+  "bugs": {
+    "url": "https://github.com/caredeskdotafrica/sdk-react-native/issues"
+  },
+  "homepage": "https://github.com/caredeskdotafrica/sdk-react-native#readme",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.14"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-native": ">=0.89.0 <1.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify:package": "npm pack --dry-run",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "node scripts/check-release-license.mjs && npm run build && changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.1.0",
+    "@types/react": "^19.3.3",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
