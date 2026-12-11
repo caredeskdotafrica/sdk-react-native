@@ -1,6 +1,6 @@
 {
   "name": "@caredesk/react-native",
-  "version": "0.0.0",
+  "version": "0.1.0-alpha.0",
   "description": "React Native in-app help for Caredesk.",
   "license": "MIT",
   "type": "module",
