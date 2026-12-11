@@ -1,0 +1,8 @@
+{
+  "mode": "pre",
+  "tag": "alpha",
+  "initialVersions": {
+    "@caredesk/react-native": "0.0.0"
+  },
+  "changesets": []
+}
