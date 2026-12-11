@@ -2,7 +2,7 @@
   "name": "@caredesk/react-native",
   "version": "0.0.0",
   "description": "React Native in-app help for Caredesk.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "sideEffects": false,
   "repository": {

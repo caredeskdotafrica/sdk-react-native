@@ -6,7 +6,7 @@ Releases use Changesets and npm trusted publishing through GitHub Actions OIDC. 
 
 - `0.0.0` was published once on 2026-12-11 to reserve the package name. It is deprecated and sits under the `bootstrap` tag. The bootstrap is done and must never be repeated.
 - `latest` still points at that deprecated `0.0.0` until the first real release moves it.
-- **No real release can happen yet.** The license decision (MIT) is not accepted, so `package.json` says `UNLICENSED` and there is no `LICENSE` file. The release license gate (`scripts/check-release-license.mjs`) fails unless `package.json` has `"license": "MIT"` and a non-empty `LICENSE` file containing the MIT text exists. Once the license is accepted, a change adds both, and only then can a release go out.
+- **Releases are prereleases for now.** The license is MIT (ADR-0014), so the release license gate passes. `.changeset/pre.json` puts Changesets in prerelease mode with the `alpha` tag: versions publish as `0.x.y-alpha.n` under the `alpha` dist-tag, and `latest` stays on the deprecated `0.0.0` bootstrap. Exit prerelease mode (`npx changeset pre exit`) only for the first supported release, with Stanley's approval.
 
 ## Normal flow
 
